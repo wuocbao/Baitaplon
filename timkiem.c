@@ -16,12 +16,12 @@ void hienThiPhong() {
 void hienThiPhongKhach() {
     int i, j;
     printf("\n===== DANH SACH PHONG =====\n");
-    printf("%-6s %-8s %-10s %-10s %-8s\n", "Ma", "Loai", "Gia/ngay", "Gia/gio", "T.thai");
-    printf("-----------------------------------------------\n");
+    printf("%-6s %-8s %-10s %-10s %-10s\n", "Ma", "Loai", "Gia/ngay", "Gia/gio", "T.thai");
+    printf("-------------------------------------------------\n");
     for (i = 0; i < HANG; i++)
         for (j = 0; j < COT; j++) {
             const Phong *p = &phong[i][j];
-            printf("%-6d %-8s %-10.0f %-10.0f %-8s\n",
+            printf("%-6d %-8s %-10.0f %-10.0f %-10s\n",
                    p->maPhong, p->loaiPhong, p->giaNgay, p->giaGio, tenTrangThai(p->trangThai));
         }
     choQuayLai();
@@ -127,9 +127,9 @@ void sapXep() {
         } else {
             qsort(ds, n, sizeof(Phong *), soSanhNgay);
             printf("\n===== SAP XEP THEO NGAY NHAN =====\n");
-            printf("%-6s %-18s %-12s %-8s\n", "Ma", "Khach", "Ngay nhan", "T.thai");
+            printf("%-6s %-18s %-12s %-10s\n", "Ma", "Khach", "Ngay nhan", "T.thai");
             for (i = 0; i < n; i++)
-                printf("%-6d %-18s %02d/%02d/%04d   %-8s\n",
+                printf("%-6d %-18s %02d/%02d/%04d   %-10s\n",
                        ds[i]->maPhong, ds[i]->khach.ten,
                        ds[i]->khach.ngay, ds[i]->khach.thang, ds[i]->khach.nam,
                        tenTrangThai(ds[i]->trangThai));

@@ -24,6 +24,7 @@
 #define TRONG 0
 #define DA_DAT 1
 #define DANG_O 2
+#define CHO_DUYET 3     /* khach dat online, cho nhan vien/quan ly xac nhan */
 
 /* Cach tinh tien */
 #define THEO_NGAY 1
@@ -94,6 +95,8 @@ void datPhong(void);
 void checkIn(void);
 void themDichVu(void);
 void checkOut(void);
+int demChoDuyet(void);
+void duyetDatPhong(void);
 
 /* ---- taikhoan.c ---- */
 void docTaiKhoan(void);
